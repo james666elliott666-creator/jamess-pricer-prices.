@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-07T17:11:00+00:00",
-  "success": 716,
+  "checkedAt": "2026-12-14T22:52:01+00:00",
+  "success": 718,
   "failures": [
     {
       "key": "material:CP-689142",
@@ -39,14 +39,6 @@
       "reason": "Displayed price disagrees with product data"
     },
     {
-      "key": "material:CP-808784",
-      "reason": "Displayed price disagrees with product data"
-    },
-    {
-      "key": "material:CP-808785",
-      "reason": "Displayed price disagrees with product data"
-    },
-    {
       "key": "material:CP-960818",
       "reason": "Product not found on source page"
     },
@@ -73,10 +65,6 @@
     {
       "key": "material:CP-905659",
       "reason": "Pack quantity changed; review required"
-    },
-    {
-      "key": "material:CP-941171",
-      "reason": "Price changed by more than the review threshold"
     },
     {
       "key": "material:CP-985638",
@@ -168,6 +156,10 @@
     },
     {
       "key": "material:CP-795601",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "key": "material:CP-555050",
       "reason": "HTTP Error 404: Not Found"
     },
     {
